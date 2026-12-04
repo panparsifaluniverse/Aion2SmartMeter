@@ -1,0 +1,96 @@
+{
+  "core_api": 1,
+  "modules": [
+    {
+      "id": "games",
+      "version": "1.227",
+      "archive": "games-1.227.zip",
+      "url": "https://github.com/panparsifaluniverse/Aion2SmartMeter/releases/download/games-v1.227/games-1.227.zip",
+      "sha256": "51e935b00290d52fd276734ec3872360deab58b859d1b882860f6f65a5b5ffe4",
+      "size": 1219346583,
+      "manifest_sha256": "fb4d5773a69dc69ca4dc738c14d140064c58f36a77145f1a05668526e06948df"
+    },
+    {
+      "id": "market",
+      "version": "1.6",
+      "archive": "market-1.6.zip",
+      "url": "https://github.com/panparsifaluniverse/Aion2SmartMeter/releases/download/market-v1.6/market-1.6.zip",
+      "sha256": "cbffbc018e28c630790612f922a2d06bb91f083f0cebc0e15da3ec306fd069b7",
+      "size": 14572662,
+      "manifest_sha256": "47fb436dd1fe21acc926590ece4d1bc71ec30f6a8042d20b4be2736ac4b11c5e"
+    },
+    {
+      "id": "dps_meter",
+      "version": "1.29",
+      "archive": "dps_meter-1.29.zip",
+      "url": "https://github.com/panparsifaluniverse/Aion2SmartMeter/releases/download/dps_meter-v1.29/dps_meter-1.29.zip",
+      "sha256": "1abcc60d7ffa8ae9d45e40c2acd1cdb890ce56ced946774a2cb32b22cf62674e",
+      "size": 2197837,
+      "manifest_sha256": "6401bbdca7a700ddb3146db17b8d0695d9fd9b8d296caa8474267195d5a2ec22"
+    },
+    {
+      "id": "dps_check",
+      "version": "1.1",
+      "archive": "dps_check-1.1.zip",
+      "url": "https://github.com/panparsifaluniverse/Aion2SmartMeter/releases/download/dps_check-v1.1/dps_check-1.1.zip",
+      "sha256": "3ca1478acd0f8d0deedc695c5ba984528fcdc28f724a4dbcd5be47fb53260596",
+      "size": 6008185,
+      "manifest_sha256": "c1d894b9acddfdcd93f392f80c99b30cdea6f8d9066943334784fd358f5669cc"
+    },
+    {
+      "id": "soul_tracking",
+      "version": "1.32",
+      "archive": "soul_tracking-1.32.zip",
+      "url": "https://github.com/panparsifaluniverse/Aion2SmartMeter/releases/download/soul_tracking-v1.32/soul_tracking-1.32.zip",
+      "sha256": "c0d79e13e3fe67558bc48a04018eb0ce4ddac9e6cec7d066372140470356e0e9",
+      "size": 11508159,
+      "manifest_sha256": "b556c4baa8b25c2613a2fcb15b944d20bb97a30567b990d237a4a536b3f28c58"
+    },
+    {
+      "id": "loot",
+      "version": "1.11",
+      "archive": "loot-1.11.zip",
+      "url": "https://github.com/panparsifaluniverse/Aion2SmartMeter/releases/download/loot-v1.11/loot-1.11.zip",
+      "sha256": "3bc349c4f222082a19f067d539436b48012efdc27596a33d7517def0bcd4cd65",
+      "size": 26947824,
+      "manifest_sha256": "aa06f852a3f6ab601ff7bca53bb053a74e057fa26c166d8686b1c978fef999b8"
+    },
+    {
+      "id": "events",
+      "version": "1.27",
+      "archive": "events-1.27.zip",
+      "url": "https://github.com/panparsifaluniverse/Aion2SmartMeter/releases/download/events-v1.27/events-1.27.zip",
+      "sha256": "bee22c207e935f67213b634aa967a8e81519ceaf2b12ac4616c8f84c0b1d3edf",
+      "size": 3798027,
+      "manifest_sha256": "a132c781c1fea0f372c71be89087e22fd09a9338906bc0ed0bcbe2d3f0d046da"
+    },
+    {
+      "id": "browser",
+      "version": "1.5",
+      "archive": "browser-1.5.zip",
+      "url": "https://github.com/panparsifaluniverse/Aion2SmartMeter/releases/download/browser-v1.5/browser-1.5.zip",
+      "sha256": "2241368d4e91fa7c0a9de6b5e8b2ca96b725d298a2ed76495af57d76891fc03e",
+      "size": 21609,
+      "manifest_sha256": "92894b45f2738e3cb32a9b1f69e77eb59c7d8b62940079a7e03691da9c6ad8fb"
+    },
+    {
+      "id": "aion2pedia",
+      "version": "1.44",
+      "archive": "aion2pedia-1.44.zip",
+      "url": "https://github.com/panparsifaluniverse/Aion2SmartMeter/releases/download/aion2pedia-v1.44/aion2pedia-1.44.zip",
+      "sha256": "066e34a5f37bec74ca7d3c8eccd189b1511ef4fe407968a924bdffcbe51cee0b",
+      "size": 4782106,
+      "manifest_sha256": "b03937a90a1b27df79e7c411c77bd976956cfa4d23e10630c93ff2ecdd778c0a"
+    },
+    {
+      "id": "shotcally",
+      "version": "1.4",
+      "archive": "shotcally-1.4.zip",
+      "url": "https://github.com/panparsifaluniverse/Aion2SmartMeter/releases/download/shotcally-v1.4/shotcally-1.4.zip",
+      "sha256": "8929f08305fb7172e0e946dad91cefa68dbd20854eff4b8d510275237f703db8",
+      "size": 32852,
+      "manifest_sha256": "2b8ee0c2da3391c15e38b6808455f3d2d2bc563092d7ac610c0f1a1c5d4cd2fe"
+    }
+  ],
+  "signature": "/MZET3O+w5HfPHpp/dpx+0K7H/6zBB0DhMgCz5Um4HN63nZZUGkGGSq5MHd1vgv7hVFrTIkpsNmvXs/Lme5wAw=="
+}
