@@ -3,12 +3,12 @@
   "modules": [
     {
       "id": "games",
-      "version": "1.227",
-      "archive": "games-1.227.zip",
-      "url": "https://github.com/panparsifaluniverse/Aion2SmartMeter/releases/download/games-v1.227/games-1.227.zip",
-      "sha256": "51e935b00290d52fd276734ec3872360deab58b859d1b882860f6f65a5b5ffe4",
-      "size": 1219346583,
-      "manifest_sha256": "fb4d5773a69dc69ca4dc738c14d140064c58f36a77145f1a05668526e06948df"
+      "version": "1.229",
+      "archive": "games-1.229.zip",
+      "url": "https://github.com/panparsifaluniverse/Aion2SmartMeter/releases/download/games-v1.229/games-1.229.zip",
+      "sha256": "15b664fe26ca1f2e7ed967026fc8e990b031bd06275da5e6d53be3e77ddfc3d2",
+      "size": 1219505924,
+      "manifest_sha256": "c1eb43aac024e6f224cf4ad27e21345bfcc359751a986c5dc4020efafd696d4a"
     },
     {
       "id": "market",
@@ -83,5 +83,5 @@
       "manifest_sha256": "b03937a90a1b27df79e7c411c77bd976956cfa4d23e10630c93ff2ecdd778c0a"
     }
   ],
-  "signature": "OlQInKq5pYZDrhNOoR0TE3Z4+p8DkOc9Feq9Jiy4JdZhRUoo6Yf9G+k7mze5wzWFuUjWvUIlV2msFva2++DOCA=="
+  "signature": "Kaa+z30TLalTSZakzH84Yu84YwOPHiTnHv9vGTMWmxlRXf0YCz2PKPDXyQSlHI6sDxMmyQV+laj1hwXFsq2OAQ=="
 }
