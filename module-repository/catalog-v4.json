@@ -21,12 +21,12 @@
     },
     {
       "id": "dps_meter",
-      "version": "1.30",
-      "archive": "dps_meter-1.30.zip",
-      "url": "https://github.com/panparsifaluniverse/Aion2SmartMeter/releases/download/dps_meter-v1.30/dps_meter-1.30.zip",
-      "sha256": "bad30e9af79efba56fdc57eba6126808822493e8a47ca737b0ac7c43793dafbe",
-      "size": 2197837,
-      "manifest_sha256": "7c844e94a0044e1ea80f7cab4960bab4c1e401275acb44923e7f0a9672cac641"
+      "version": "1.33",
+      "archive": "dps_meter-1.33.zip",
+      "url": "https://github.com/panparsifaluniverse/Aion2SmartMeter/releases/download/dps_meter-v1.33/dps_meter-1.33.zip",
+      "sha256": "68225994ea77bfd638880d0d303c004b94ea954ed9089a659cfda8c4d3e2da92",
+      "size": 2228965,
+      "manifest_sha256": "aea8e0024b539db9e2d79a9f83eca016c6689e0fcb3582df7b088db01fca951c"
     },
     {
       "id": "dps_check",
@@ -92,5 +92,5 @@
       "manifest_sha256": "301256829a5969ac13f54a46df49c7cd8261aa47b118aa4fc0cee34ccb93b7ed"
     }
   ],
-  "signature": "UiF/tW3oTFDIrBb2UUSsyCE9ixlkogGyXBZA2rgYhpm//t5M1teuAhpzNowTB8Y1hqWTEdSfSi6Z9X69w19nBg=="
+  "signature": "qOkztjftfCw84XlucTqqT0or9lBj4BrTzQFivYaZXAtLkVdkOlnJjGx9enhQz1qIfTB+Oj57RWsD0PYjFKz6Aw=="
 }
