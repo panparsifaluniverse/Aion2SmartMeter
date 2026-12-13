@@ -2,6 +2,15 @@
   "core_api": 1,
   "modules": [
     {
+      "id": "shotcally",
+      "version": "1.22",
+      "archive": "shotcally-1.22.zip",
+      "url": "https://github.com/panparsifaluniverse/Aion2SmartMeter/releases/download/shotcally-v1.22/shotcally-1.22.zip",
+      "sha256": "3c6e8322956fc55ba13ec004583c8bae4bd4ae20b38b22348645bd6754849783",
+      "size": 90116,
+      "manifest_sha256": "301256829a5969ac13f54a46df49c7cd8261aa47b118aa4fc0cee34ccb93b7ed"
+    },
+    {
       "id": "games",
       "version": "1.230",
       "archive": "games-1.230.zip",
@@ -30,12 +39,12 @@
     },
     {
       "id": "dps_check",
-      "version": "1.1",
-      "archive": "dps_check-1.1.zip",
-      "url": "https://github.com/panparsifaluniverse/Aion2SmartMeter/releases/download/dps_check-v1.1/dps_check-1.1.zip",
-      "sha256": "3ca1478acd0f8d0deedc695c5ba984528fcdc28f724a4dbcd5be47fb53260596",
-      "size": 6008185,
-      "manifest_sha256": "c1d894b9acddfdcd93f392f80c99b30cdea6f8d9066943334784fd358f5669cc"
+      "version": "1.2",
+      "archive": "dps_check-1.2.zip",
+      "url": "https://github.com/panparsifaluniverse/Aion2SmartMeter/releases/download/dps_check-v1.2/dps_check-1.2.zip",
+      "sha256": "5cfde7c5f24d42345fc705c10be72ec241aef29d61e8fd0550f695fb39cae15a",
+      "size": 6082463,
+      "manifest_sha256": "a5f8fb28baa6b1c31c6e7a4db975aaf5e4113fbb2633f3b0f0ae0ccbc8fa7f34"
     },
     {
       "id": "soul_tracking",
@@ -81,16 +90,7 @@
       "sha256": "066e34a5f37bec74ca7d3c8eccd189b1511ef4fe407968a924bdffcbe51cee0b",
       "size": 4782106,
       "manifest_sha256": "b03937a90a1b27df79e7c411c77bd976956cfa4d23e10630c93ff2ecdd778c0a"
-    },
-    {
-      "id": "shotcally",
-      "version": "1.22",
-      "archive": "shotcally-1.22.zip",
-      "url": "https://github.com/panparsifaluniverse/Aion2SmartMeter/releases/download/shotcally-v1.22/shotcally-1.22.zip",
-      "sha256": "3c6e8322956fc55ba13ec004583c8bae4bd4ae20b38b22348645bd6754849783",
-      "size": 90116,
-      "manifest_sha256": "301256829a5969ac13f54a46df49c7cd8261aa47b118aa4fc0cee34ccb93b7ed"
     }
   ],
-  "signature": "tYBXMsX40RTgoswutGYM3X4zcC35UAFeIMr/0qIDgAOTOs83urQrCSk4B+PqRQwAeP8xxaj0ybiDFDxShWKrCQ=="
+  "signature": "IoXKIzycCn2gPSDRBJGeRpv/bP/JfivgB6cTAXE3yoKkRM6c8C0ognadCZ1bWexHXIs2euSfrc5/9ajP7x2qBg=="
 }
