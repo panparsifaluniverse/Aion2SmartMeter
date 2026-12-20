@@ -66,12 +66,12 @@
     },
     {
       "id": "events",
-      "version": "1.27",
-      "archive": "events-1.27.zip",
-      "url": "https://github.com/panparsifaluniverse/Aion2SmartMeter/releases/download/events-v1.27/events-1.27.zip",
-      "sha256": "bee22c207e935f67213b634aa967a8e81519ceaf2b12ac4616c8f84c0b1d3edf",
-      "size": 3798027,
-      "manifest_sha256": "a132c781c1fea0f372c71be89087e22fd09a9338906bc0ed0bcbe2d3f0d046da"
+      "version": "1.28",
+      "archive": "events-1.28.zip",
+      "url": "https://github.com/panparsifaluniverse/Aion2SmartMeter/releases/download/events-v1.28/events-1.28.zip",
+      "sha256": "e1286da16b948a7438ab54066ac359b3c4d57c15a0a38ae2ca7efbdb5d1f67f0",
+      "size": 3798631,
+      "manifest_sha256": "ed0198ae26eb09653ba5b9625ba712a23bf1fe098dcad892635abe713713fae9"
     },
     {
       "id": "browser",
@@ -92,5 +92,5 @@
       "manifest_sha256": "b03937a90a1b27df79e7c411c77bd976956cfa4d23e10630c93ff2ecdd778c0a"
     }
   ],
-  "signature": "IoXKIzycCn2gPSDRBJGeRpv/bP/JfivgB6cTAXE3yoKkRM6c8C0ognadCZ1bWexHXIs2euSfrc5/9ajP7x2qBg=="
+  "signature": "H8UQkNkOxXtTasYzORbeUjvzqYonVVwQqB2CqW6NkwV0xC+CdDjZ52OulKtcg1DMlIcZbOBrb1et+pY2KaNlAg=="
 }
